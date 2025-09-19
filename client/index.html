@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Student Management System</h1>
+      <p>Manage student records efficiently</p>
+    </header>
+
+    <section class="form-section">
+      <h2 id="form-title">Add New Student</h2>
+      <form id="student-form">
+        <input type="hidden" id="student-id" />
+        <div class="form-group">
+          <label for="rollNo">Roll No *</label>
+          <input type="text" id="rollNo" required placeholder="Enter roll number" />
+        </div>
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" required placeholder="Enter full name" />
+        </div>
+        <div class="form-group">
+          <label for="division">Division *</label>
+          <input type="text" id="division" required placeholder="e.g., A, B, Computer Science" />
+        </div>
+        <div class="form-group">
+          <label for="phoneNumber">Phone Number *</label>
+          <input type="tel" id="phoneNumber" required placeholder="Enter phone number" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" required placeholder="Enter email address" />
+        </div>
+        <button type="submit" id="submit-btn">Add Student</button>
+        <button type="button" id="cancel-btn" class="hidden">Cancel</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Student List</h2>
+      <input type="text" id="search" placeholder="Search students..." />
+      <table id="student-table">
+        <thead>
+          <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Division</th>
+            <th>Phone Number</th>
+            <th>Email</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Student rows will be dynamically inserted here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
